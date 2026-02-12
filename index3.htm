@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset="UTF-8">
+                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>Document</title>
+                    <style>
+                        body{
+                            align-items: center;
+                            justify-content: center;
+                            display: flex;
+                            height: 100vh;
+                            align-content: center;
+                            background-color: red;
+                        }#userForm{
+                            background-color: antiquewhite;
+                            padding: 10px;
+                            border-radius: 10px;
+                            
+                        }#result{
+                            background-color: blueviolet;
+                            
+                        }
+                    
+                    </style>
+                </head>
+                <body>
+                    <form id="userForm">
+                        <input type="text" id="name" placeholder="Enter name" required /> <br>
+                            <input type="email" id="email" placeholder="Enter email" required /><br><br>
+                                <button type="submit">Submit</button>
+                            </form><br>
+
+                                <div id="result"></div>
+
+
+                                <script>
+                                    const form = document.getElementById("userForm");
+                                    const result = document.getElementById("result");
+
+                                    form.addEventListener("submit", function (e)
+                                     {
+                                       e.preventDefault(); // Prevent page reload
+
+                                    const name = document.getElementById("name").value;
+                                    const email = document.getElementById("email").value;
+
+                                    const userDiv = document.createElement("div");
+                                    userDiv.innerHTML = `<p><strong>Name:</strong> ${name}</p>
+                                    <p><strong>Email:</strong> ${email}</p>`;
+                                    result.appendChild(userDiv);
+
+//   form.reset();
+});
+
+                                </script>
+                            </body>
+                        </html>

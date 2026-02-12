@@ -1,0 +1,12 @@
+// let result= document.getElementById("test");
+// result.innerText = "hello, how are you";
+// let abc = document.getElementsByClassName("box");
+// abc[0].innerText = "hi....";
+// let _tesk = document.getElementsByTagName("h2");
+// _tesk[0].innerText = "ok";
+// let _task = document.getElementsByTagName("h2");
+// _task[0].innerText = "run";
+// _task[1].innerText = "hii";
+// _task[2].innerText = "text";
+// document.getElementById("g").innerText = "ok";
+document.getElementsByClassName("ilp).inerText=", welcome, ";");
